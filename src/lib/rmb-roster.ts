@@ -136,7 +136,7 @@ export function preferRmbRosterIfStale(live: Player[], teamId: string): Player[]
   });
 
   const leftoverSlugs = new Set(
-    ['izan-almansa', 'eli-john-ndiaye', 'max-shulga', 'mady-sissoko', 'omer-yurtseven'].map(
+    ['izan-almansa', 'mady-sissoko', 'omer-yurtseven'].map(
       canonicalPlayerSlug
     )
   );
