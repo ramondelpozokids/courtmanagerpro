@@ -40,6 +40,7 @@ import {
   ATM_SHOP_IMAGES,
 } from '@/data/clubs/atm-data';
 import { vbcPlayers, vbcInventory, vbcRequests, vbcTrips, vbcAlerts, vbcLaundry, vbcCoachingStaff } from '@/data/clubs/vbc-data';
+import { RMB_OFFICIAL_NEWS } from '@/data/rmb-official-news';
 
 const rmbPack: ClubDemoPack = {
   branding: {
@@ -48,7 +49,7 @@ const rmbPack: ClubDemoPack = {
     name: 'Real Madrid Baloncesto',
     shortName: 'RMB',
     tagline: 'Primer Equipo · Sede Social Real Madrid',
-    venue: 'WiZink Center · Madrid',
+    venue: 'Movistar Arena · Madrid',
     sport: 'basketball',
     league: 'ACB',
     primaryColor: '#FFFFFF',
@@ -157,14 +158,7 @@ const rmbPack: ClubDemoPack = {
       },
     ],
   },
-  news: [
-    { id: 'n1', title: 'Comunicado Oficial: renovación de Sergio Llull', tag: 'Comunicado', image: 'https://assets.realmadrid.com/is/image/realmadrid/llull?$Desktop$&fit=wrap&wid=400', description: 'El capitán amplía su contrato hasta el final de la temporada 2026-27. Llegó en 2007, suma 29 títulos y 1.249 partidos con la elástica blanca.', date: '2026-07-24' },
-    { id: 'n2', title: 'Jantunen: “Puedo ayudar al Real Madrid a ganar”', tag: 'Fichajes', image: 'https://assets.realmadrid.com/is/image/realmadrid/ND-ENTREVISTA-02-MIKAEL-JANTUNEN_JT10348?$Desktop$&fit=wrap&wid=400', description: 'El ala-pívot finlandés debuta en Realmadrid TV tras firmar: “El Real Madrid es uno de los clubes más grandes del mundo”.', date: '2026-07-22' },
-    { id: 'n3', title: 'Comunicado Oficial: Mikael Jantunen', tag: 'Fichajes', image: 'https://assets.realmadrid.com/is/image/realmadrid/ND-RECONOCIMIENTO-MIKAEL-JANTUNEN_JT10412?$Desktop$&fit=wrap&wid=400', description: 'El finlandés completa su reconocimiento médico y se incorpora al proyecto de Pedro Martínez.', date: '2026-07-22' },
-    { id: 'n4', title: 'Luwawu-Cabarrot: “Estoy en mis mejores años”', tag: 'Fichajes', image: 'https://assets.realmadrid.com/is/image/realmadrid/ND_TIMOTHE_ENTREVISTA_MJ18635?$Desktop$&fit=wrap&wid=400', description: 'El exterior francés asegura que aportará experiencia y competitividad al primer equipo.', date: '2026-07-17' },
-    { id: 'n5', title: 'Pedro Martínez: “Es un grandísimo reto”', tag: 'Entrenador', image: 'https://assets.realmadrid.com/is/image/realmadrid/ND-PEDRO-MARTINEZ_SG16014?$Desktop$&fit=wrap&wid=400', description: 'El nuevo técnico presenta su idea de juego: defensa activa, ritmo y que todos se sientan importantes.', date: '2026-07-06' },
-    { id: 'n6', title: 'Así es la nueva camiseta de baloncesto 2026-27', tag: 'Equipación', image: 'https://assets.realmadrid.com/is/image/realmadrid/ND-NUEVA-CAMISETA-BALONCESTO?$Desktop$&fit=wrap&wid=400', description: 'El club presenta la camiseta oficial del primer equipo para la temporada 2026-27.', date: '2026-06-29' },
-  ],
+  news: RMB_OFFICIAL_NEWS,
   players: initialPlayers,
   coachingStaff: initialCoachingStaff,
   inventory: initialInventory,

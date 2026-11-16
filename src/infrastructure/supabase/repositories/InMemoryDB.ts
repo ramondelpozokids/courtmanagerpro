@@ -11,6 +11,7 @@ import {
   buildRmbDemoStaffFromOfficial,
 } from "@/lib/build-rmb-demo-roster";
 import { RMB_BASKETBALL_KIT_2627 } from "@/data/rmb-basketball-kit-2627";
+import { RMB_OFFICIAL_TRIPS } from "@/data/rmb-official-trips";
 
 // Plantilla RMB desde realmadrid.com — regenerar: npm run sync:rm-plantilla
 export const initialPlayers: any[] = buildRmbDemoPlayersFromOfficial();
@@ -153,92 +154,7 @@ export const initialRequests: any[] = [
   }
 ];
 
-export const initialTrips: any[] = [
-  {
-    id: "t1",
-    destination: "Coca-Cola Arena",
-    opponent: "Dubai Basketball",
-    departureDate: "2026-09-23",
-    returnDate: "2026-09-25",
-    status: "planificado",
-    packingList: [
-      { id: "tp1a", itemName: "Equipación Visitante Morada", quantityRequired: 17, quantityPacked: 0, category: "camiseta_juego", isPacked: false },
-      { id: "tp1b", itemName: "Camisetas de Calentamiento", quantityRequired: 17, quantityPacked: 0, category: "camiseta_entrenamiento", isPacked: false },
-      { id: "tp1c", itemName: "Botiquín de Viaje Euroliga", quantityRequired: 2, quantityPacked: 0, category: "medico", isPacked: false },
-    ],
-    notes: "Euroliga J1 · 24 sep 18:00 · visitante · calendario oficial realmadrid.com",
-  },
-  {
-    id: "t2",
-    destination: "Movistar Arena",
-    opponent: "Unicaja",
-    departureDate: "2026-09-27",
-    returnDate: "2026-09-27",
-    status: "planificado",
-    packingList: [
-      { id: "tp2a", itemName: "Equipación Local Blanca (Camisetas + Shorts)", quantityRequired: 17, quantityPacked: 0, category: "camiseta_juego", isPacked: false },
-      { id: "tp2b", itemName: "Camisetas de Calentamiento", quantityRequired: 17, quantityPacked: 0, category: "camiseta_entrenamiento", isPacked: false },
-      { id: "tp2c", itemName: "Botiquín Médico Principal", quantityRequired: 2, quantityPacked: 0, category: "medico", isPacked: false },
-    ],
-    notes: "Liga Endesa J1 · 27 sep 19:00 · local · calendario oficial realmadrid.com",
-  },
-  {
-    id: "t3",
-    destination: "Turkcell Basketball Development Center",
-    opponent: "Anadolu Efes",
-    departureDate: "2026-09-28",
-    returnDate: "2026-09-30",
-    status: "planificado",
-    packingList: [
-      { id: "tp3a", itemName: "Equipación Visitante Morada", quantityRequired: 17, quantityPacked: 0, category: "camiseta_juego", isPacked: false },
-      { id: "tp3b", itemName: "Camisetas de Calentamiento", quantityRequired: 17, quantityPacked: 0, category: "camiseta_entrenamiento", isPacked: false },
-      { id: "tp3c", itemName: "Botiquín de Viaje Euroliga", quantityRequired: 2, quantityPacked: 0, category: "medico", isPacked: false },
-    ],
-    notes: "Euroliga J2 · 29 sep 19:00 · visitante · Estambul · calendario oficial realmadrid.com",
-  },
-  {
-    id: "t4",
-    destination: "Arena Sofia",
-    opponent: "Hapoel IBI Tel Aviv",
-    departureDate: "2026-09-30",
-    returnDate: "2026-10-02",
-    status: "planificado",
-    packingList: [
-      { id: "tp4a", itemName: "Equipación Visitante Morada", quantityRequired: 17, quantityPacked: 0, category: "camiseta_juego", isPacked: false },
-      { id: "tp4b", itemName: "Camisetas de Calentamiento", quantityRequired: 17, quantityPacked: 0, category: "camiseta_entrenamiento", isPacked: false },
-      { id: "tp4c", itemName: "Botiquín de Viaje Euroliga", quantityRequired: 2, quantityPacked: 0, category: "medico", isPacked: false },
-    ],
-    notes: "Euroliga J3 · 1 oct 19:00 · visitante · Sofía · calendario oficial realmadrid.com",
-  },
-  {
-    id: "t5",
-    destination: "Multiusos Fontes do Sar",
-    opponent: "Monbus Obradoiro",
-    departureDate: "2026-10-03",
-    returnDate: "2026-10-05",
-    status: "planificado",
-    packingList: [
-      { id: "tp5a", itemName: "Equipación Visitante Morada", quantityRequired: 17, quantityPacked: 0, category: "camiseta_juego", isPacked: false },
-      { id: "tp5b", itemName: "Camisetas de Calentamiento", quantityRequired: 17, quantityPacked: 0, category: "camiseta_entrenamiento", isPacked: false },
-      { id: "tp5c", itemName: "Botiquín Médico Principal", quantityRequired: 2, quantityPacked: 0, category: "medico", isPacked: false },
-    ],
-    notes: "Liga Endesa J2 · 4 oct 12:30 · visitante · Santiago · calendario oficial realmadrid.com",
-  },
-  {
-    id: "t6",
-    destination: "Movistar Arena",
-    opponent: "Partizán de Belgrado",
-    departureDate: "2026-10-08",
-    returnDate: "2026-10-08",
-    status: "planificado",
-    packingList: [
-      { id: "tp6a", itemName: "Equipación Local Blanca (Camisetas + Shorts)", quantityRequired: 17, quantityPacked: 0, category: "camiseta_juego", isPacked: false },
-      { id: "tp6b", itemName: "Camisetas de Calentamiento", quantityRequired: 17, quantityPacked: 0, category: "camiseta_entrenamiento", isPacked: false },
-      { id: "tp6c", itemName: "Botiquín Médico Principal", quantityRequired: 2, quantityPacked: 0, category: "medico", isPacked: false },
-    ],
-    notes: "Euroliga J4 · 8 oct 20:45 · local · calendario oficial realmadrid.com",
-  },
-];
+export const initialTrips: any[] = [...RMB_OFFICIAL_TRIPS];
 
 export const initialLaundry: any[] = [
   { id: "l1", name: "Lote Entrenamiento Principal - RMB", itemCount: 24, status: "WASHING", receivedDate: "2026-06-18", responsible: "Carlos R. Kobe (Utillero)" },
@@ -268,7 +184,7 @@ export const initialAlerts: any[] = [
   { id: "a1", team_id: "team-acb-123", type: "stock_bajo", severity: "critical", title: "Stock Crítico", message: "Zapatillas Baloncesto Pro Bounce RMB Edition están bajo mínimos (2 unidades)", entity_type: "inventory_item", entity_id: "i4", is_read: false, is_dismissed: false, read_by: null, read_at: null, auto_generated: true, metadata: {}, created_at: "2026-06-18T08:30:00.000Z" },
   { id: "a2", team_id: "team-acb-123", type: "caducidad_proxima", severity: "warning", message: "Geles Antiinflamatorios Rápido han CADUCADO el 2026-05-10", entity_type: "medical_item", entity_id: "m3", is_read: false, is_dismissed: false, read_by: null, read_at: null, auto_generated: true, metadata: {}, created_at: "2026-06-17T10:00:00.000Z" },
   { id: "a3", team_id: "team-acb-123", type: "solicitud_pendiente", severity: "info", message: "Nueva solicitud de equipación de Facundo Campazzo", entity_type: "request", entity_id: "r1", is_read: false, is_dismissed: false, read_by: null, read_at: null, auto_generated: true, metadata: {}, created_at: "2026-06-18T09:15:00.000Z" },
-  { id: "a4", team_id: "team-acb-123", type: "cumpleaños", severity: "info", title: "Cumpleaños de la Plantilla", message: "¡ALERTA DE CUMPLEAÑOS! El pívot Alex Len cumple años el 16 de Junio. Preparar lote de equipación oficial de regalo.", entity_type: "player", entity_id: "p16", is_read: false, is_dismissed: false, read_by: null, read_at: null, auto_generated: true, metadata: {}, created_at: "2026-06-16T09:00:00.000Z" },
+  { id: "a4", team_id: "team-acb-123", type: "cumpleaños", severity: "info", title: "Cumpleaños de la Plantilla", message: "¡ALERTA DE CUMPLEAÑOS! El ala-pívot Eli Ndiaye cumple años el 26 de Junio. Preparar lote de equipación oficial de regalo.", entity_type: "player", entity_id: "p16", is_read: false, is_dismissed: false, read_by: null, read_at: null, auto_generated: true, metadata: {}, created_at: "2026-06-16T09:00:00.000Z" },
   { id: "a5", team_id: "team-acb-123", type: "cumpleaños", severity: "info", title: "Cumpleaños de la Plantilla", message: "¡ALERTA DE CUMPLEAÑOS! El base Theo Maledon cumple años el 12 de Junio. Preparar lote de equipación oficial de regalo.", entity_type: "player", entity_id: "p5", is_read: false, is_dismissed: false, read_by: null, read_at: null, auto_generated: true, metadata: {}, created_at: "2026-06-12T09:00:00.000Z" }
 ];
 

@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "sync:rm-plantilla": "node scripts/sync-rm-plantilla.mjs",
+    "sync:rm-calendario": "npx tsx scripts/sync-rmb-calendar.ts",
     "sync:rm-stats": "node scripts/sync-rm-plantilla.mjs",
     "sync:roster": "node scripts/sync-rm-plantilla.mjs",
     "check:rmb-provisional": "npx tsx scripts/check-rmb-provisional-roster.ts",

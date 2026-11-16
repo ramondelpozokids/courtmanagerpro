@@ -10,6 +10,7 @@ import {
   isFootballFirstTeamFixture,
 } from './parser';
 import { CLUB_TEAM_IDS } from '@/lib/club-team-ids';
+import { RMB_OFFICIAL_CALENDAR } from '@/data/rmb-official-calendar';
 
 const HEADERS = {
   'User-Agent':
@@ -76,13 +77,26 @@ export async function fetchOfficialCalendar(
   const meta = getOfficialCalendarMeta(sport);
   const { from, to } = extendedWindow();
   const url = diaryUrl(from, to, meta.tag);
-  const res = await fetchWithRetry(url);
+  let res: Response;
+  try {
+    res = await fetchWithRetry(url);
+  } catch (err) {
+    if (sport === 'basketball' && RMB_OFFICIAL_CALENDAR.fixtures.length) {
+      console.warn('[calendar-sync] live fetch failed, using RMB snapshot', err);
+      return RMB_OFFICIAL_CALENDAR;
+    }
+    throw err;
+  }
   const json = (await res.json()) as {
     data?: { matchList?: { items?: Array<Record<string, unknown>> } };
     errors?: Array<{ message?: string }>;
   };
 
   if (json.errors?.length) {
+    if (sport === 'basketball' && RMB_OFFICIAL_CALENDAR.fixtures.length) {
+      console.warn('[calendar-sync] GraphQL error, using RMB snapshot');
+      return RMB_OFFICIAL_CALENDAR;
+    }
     throw new Error(json.errors.map((e) => e.message).filter(Boolean).join('; ') || 'GraphQL error');
   }
 
@@ -100,6 +114,9 @@ export async function fetchOfficialCalendar(
   );
 
   if (unique.length === 0) {
+    if (sport === 'basketball' && RMB_OFFICIAL_CALENDAR.fixtures.length) {
+      return RMB_OFFICIAL_CALENDAR;
+    }
     throw new Error(
       sport === 'football'
         ? 'Calendario oficial de fútbol vacío o no parseable'

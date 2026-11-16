@@ -105,6 +105,7 @@ export async function fetchRmbOfficialNews(): Promise<ClubNewsItem[]> {
   for (const raw of collected) {
     const mapped = mapItem(raw);
     if (!mapped || seen.has(mapped.id)) continue;
+    if ((mapped.url || '').includes('/cantera/')) continue;
     seen.add(mapped.id);
     items.push(mapped);
   }
