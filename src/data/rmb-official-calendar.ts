@@ -1,4 +1,4 @@
-// Auto-generated from realmadrid.com — 2026-11-16T11:32:19.364Z
+// Auto-generated from realmadrid.com — 2026-12-12T18:32:50.145Z
 // Source: https://www.realmadrid.com/es-ES/calendario?filter-football=&filter-basketball=realmadrid-com:sports/baloncesto/primer-equipo-masculino
 // Regenerar: npx tsx scripts/sync-rmb-calendar.ts
 
@@ -8,7 +8,7 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
   "source_id": "real_madrid_official_calendar",
   "source_url": "https://www.realmadrid.com/es-ES/calendario?filter-football=&filter-basketball=realmadrid-com:sports/baloncesto/primer-equipo-masculino",
   "source_label": "Real Madrid — Primer Equipo Baloncesto",
-  "fetched_at": "2026-11-16T11:32:19.364Z",
+  "fetched_at": "2026-12-12T18:32:50.145Z",
   "fixtures": [
     {
       "official_id": null,
@@ -2568,7 +2568,7 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "match_datetime": "2026-11-18T17:00:00.000Z",
       "match_date": "2026-11-18",
       "match_time": "18:00",
-      "rival": "Besiktas Istanbul",
+      "rival": "Besiktas Fuzul Istanbul",
       "home_away": "visitante",
       "competition": "Euroliga",
       "competition_slug": "euroliga",
@@ -2576,12 +2576,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Turkcell Basketball Development Center",
       "city": null,
       "country": "TR",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 83,
+      "score_away": 79,
+      "score_text": "83-79",
       "partial_score": null,
-      "result": null,
+      "result": "derrota",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/besiktas-istanbul-real-madrid-18-11-2026"
     },
     {
@@ -2598,12 +2598,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Sunel Arena",
       "city": null,
       "country": "GR",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 92,
+      "score_away": 76,
+      "score_text": "92-76",
       "partial_score": null,
-      "result": null,
+      "result": "derrota",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/olympiacos-piraeus-real-madrid-20-11-2026"
     },
     {
@@ -2620,12 +2620,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Movistar Arena",
       "city": null,
       "country": "ES",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 91,
+      "score_away": 88,
+      "score_text": "91-88",
       "partial_score": null,
-      "result": null,
+      "result": "victoria",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-asisa-joventut-22-11-2026"
     },
     {
@@ -2642,12 +2642,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Movistar Arena",
       "city": null,
       "country": "ES",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 108,
+      "score_away": 93,
+      "score_text": "108-93",
       "partial_score": null,
-      "result": null,
+      "result": "victoria",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-zalgiris-kaunas-25-11-2026"
     },
     {
@@ -2664,12 +2664,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Movistar Arena",
       "city": null,
       "country": "ES",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 89,
+      "score_away": 77,
+      "score_text": "89-77",
       "partial_score": null,
-      "result": null,
+      "result": "victoria",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-barca-03-12-2026"
     },
     {
@@ -2686,12 +2686,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Movistar Arena",
       "city": null,
       "country": "ES",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 116,
+      "score_away": 78,
+      "score_text": "116-78",
       "partial_score": null,
-      "result": null,
+      "result": "victoria",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-morabanc-andorra-06-12-2026"
     },
     {
@@ -2708,12 +2708,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Coliseum A Coruña",
       "city": null,
       "country": "ES",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 83,
+      "score_away": 104,
+      "score_text": "83-104",
       "partial_score": null,
-      "result": null,
+      "result": "victoria",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/leyma-coruna-real-madrid-08-12-2026"
     },
     {
@@ -2730,12 +2730,12 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "venue": "Adidas Arena",
       "city": null,
       "country": "FR",
-      "status": "pendiente",
-      "score_home": 0,
-      "score_away": 0,
-      "score_text": "0-0",
+      "status": "finalizado",
+      "score_home": 80,
+      "score_away": 75,
+      "score_text": "80-75",
       "partial_score": null,
-      "result": null,
+      "result": "derrota",
       "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/paris-basketball-real-madrid-10-12-2026"
     },
     {
@@ -2938,7 +2938,7 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
     },
     {
       "official_id": "2026-6201-210",
-      "official_slug": "real-madrid-olympiacos-piraeus-08-01-2027",
+      "official_slug": "real-madrid-olympiacos-piraeus-07-01-2027",
       "match_datetime": "2027-01-07T19:45:00.000Z",
       "match_date": "2027-01-07",
       "match_time": "20:45",
@@ -2956,14 +2956,14 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "score_text": "0-0",
       "partial_score": null,
       "result": null,
-      "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-olympiacos-piraeus-08-01-2027"
+      "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-olympiacos-piraeus-07-01-2027"
     },
     {
       "official_id": "2026-6200-146",
       "official_slug": "real-madrid-fiatc-girona-10-01-2027",
-      "match_datetime": "2027-01-10T11:00:00.000Z",
+      "match_datetime": "2027-01-10T11:30:00.000Z",
       "match_date": "2027-01-10",
-      "match_time": "12:00",
+      "match_time": "12:30",
       "rival": "FIATC Girona",
       "home_away": "local",
       "competition": "Liga Endesa",
@@ -3422,11 +3422,11 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
     },
     {
       "official_id": "2026-6201-340",
-      "official_slug": "real-madrid-besiktas-istanbul-26-03-2027",
+      "official_slug": "real-madrid-besiktas-fuzul-istanbul-26-03-2027",
       "match_datetime": "2027-03-26T19:45:00.000Z",
       "match_date": "2027-03-26",
       "match_time": "20:45",
-      "rival": "Besiktas Istanbul",
+      "rival": "Besiktas Fuzul Istanbul",
       "home_away": "local",
       "competition": "Euroliga",
       "competition_slug": "euroliga",
@@ -3440,7 +3440,7 @@ export const RMB_OFFICIAL_CALENDAR: OfficialCalendarSnapshot = {
       "score_text": "0-0",
       "partial_score": null,
       "result": null,
-      "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-besiktas-istanbul-26-03-2027"
+      "official_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/partidos/real-madrid-besiktas-fuzul-istanbul-26-03-2027"
     },
     {
       "official_id": "2026-6200-234",

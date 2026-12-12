@@ -1,70 +1,79 @@
-// Auto-generated from realmadrid.com — 2026-11-16T11:32:21.032Z
+// Auto-generated from realmadrid.com — 2026-12-12T18:32:50.235Z
 // Regenerar: npx tsx scripts/sync-rmb-calendar.ts
 
 import type { ClubNewsItem } from '@/data/clubs/types';
 
 export const RMB_OFFICIAL_NEWS: ClubNewsItem[] = [
   {
-    "id": "campofrio-nuevo-patrocinador-oficial-del-real-madrid-de-baloncesto-16-11-2026",
-    "title": "Campofrío, nuevo patrocinador oficial del Real Madrid de baloncesto",
+    "id": "rio-breogan-real-madrid-12-12-2026",
+    "title": "Río Breogán-Real Madrid: a seguir invictos en Liga",
     "tag": "Noticias",
-    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-PATROCINIO-CAMPOFRIO-BALONCESTO?$Desktop$&fit=wrap&wid=800",
-    "description": "Campofrío, nuevo patrocinador oficial del Real Madrid de baloncesto",
-    "date": "2026-11-16",
-    "url": "https://www.realmadrid.com/es-ES/noticias/club/patrocinadores/campofrio-nuevo-patrocinador-oficial-del-real-madrid-de-baloncesto-16-11-2026"
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-RM-BILBAO-BASKET-ALEGRIA-GRUPO_1VC0147_?$Desktop$&fit=wrap&wid=800",
+    "description": "Río Breogán-Real Madrid: a seguir invictos en Liga",
+    "date": "2026-12-12",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/previas/rio-breogan-real-madrid-12-12-2026"
   },
   {
-    "id": "cronica-baskonia-real-madrid-15-11-2026",
-    "title": "84-98: Octava victoria seguida del líder",
-    "tag": "Crónica",
-    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-J08-BASKONIA-RM-CABARROT_RS951844_?$Desktop$&fit=wrap&wid=800",
-    "description": "84-98: Octava victoria seguida del líder",
-    "date": "2026-11-15",
-    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/cronicas/cronica-baskonia-real-madrid-15-11-2026"
-  },
-  {
-    "id": "pedro-15-11-2026",
-    "title": "Pedro Martínez: “Hemos hecho un muy buen partido”",
-    "tag": "Rueda de prensa",
-    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-ACB-RM-UINICAJA-PEDRO-MARTINEZ_2VC6973?$Desktop$&fit=wrap&wid=800",
-    "description": "Pedro Martínez: “Hemos hecho un muy buen partido”",
-    "date": "2026-11-15",
-    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/ruedas-de-prensa/pedro-15-11-2026"
-  },
-  {
-    "id": "comunicado-oficial-ndiaye-15-11-2026",
-    "title": "Comunicado Oficial: Ndiaye",
-    "tag": "Comunicado",
-    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-NDIAYE_SG19951?$Desktop$&fit=wrap&wid=800",
-    "description": "Comunicado Oficial: Ndiaye",
-    "date": "2026-11-15",
-    "url": "https://www.realmadrid.com/es-ES/noticias/club/comunicados/comunicado-oficial-ndiaye-15-11-2026"
-  },
-  {
-    "id": "pedro-martinez-iguala-el-record-de-partidos-dirigidos-en-la-acb-15-11-2026",
-    "title": "Pedro Martínez iguala el récord de partidos dirigidos en la ACB",
+    "id": "declas-pradilla-pre-breogan-real-madrid-liga-endesa-11-12-2026",
+    "title": "Pradilla: “Vamos a salir a darlo todo frente al Breogán”",
     "tag": "Actualidad",
-    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-J08-BASKONIA-RM-PEDRO-MARTINEZ_RS951830_?$Desktop$&fit=wrap&wid=800",
-    "description": "Pedro Martínez iguala el récord de partidos dirigidos en la ACB",
-    "date": "2026-11-15",
-    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/pedro-martinez-iguala-el-record-de-partidos-dirigidos-en-la-acb-15-11-2026"
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-PRADILLA_SG17280?$Desktop$&fit=wrap&wid=800",
+    "description": "Pradilla: “Vamos a salir a darlo todo frente al Breogán”",
+    "date": "2026-12-11",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/declas-pradilla-pre-breogan-real-madrid-liga-endesa-11-12-2026"
   },
   {
-    "id": "pablo-mera-debuta-con-el-real-madrid-08-11-2026",
-    "title": "Pablo Mera debuta con el Real Madrid",
+    "id": "las-mejores-jugadas-de-la-semana-11-12-2026",
+    "title": "Las mejores jugadas de la semana",
     "tag": "Actualidad",
-    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-J07-RM-MURCIA-MERA_SG12624?$Desktop$&fit=wrap&wid=800",
-    "description": "Pablo Mera debuta con el Real Madrid",
-    "date": "2026-11-08",
-    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/pablo-mera-debuta-con-el-real-madrid-08-11-2026"
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-MATE-PROCIDA-02_SG19865?$Desktop$&fit=wrap&wid=800",
+    "description": "Las mejores jugadas de la semana",
+    "date": "2026-12-11",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/las-mejores-jugadas-de-la-semana-11-12-2026"
   },
   {
-    "id": "llull-record-de-temporadas-en-la-euroliga-04-11-2026",
-    "title": "Llull, récord de temporadas en la Euroliga",
+    "id": "venta-de-abonos-para-la-copa-del-rey-de-baloncesto-10-12-2026",
+    "title": "Venta de abonos para la Copa del Rey de baloncesto",
     "tag": "Actualidad",
-    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-EUROLIGA-J10-RM-PANATHINAIKOS-LLULL-01_1VC0504?$Desktop$&fit=wrap&wid=800",
-    "description": "Llull, récord de temporadas en la Euroliga",
-    "date": "2026-11-04",
-    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/llull-record-de-temporadas-en-la-euroliga-04-11-2026"
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-RM-BILBAO-BASKET-ALEGRIA-GRUPO_1VC1081_?$Desktop$&fit=wrap&wid=800",
+    "description": "Venta de abonos para la Copa del Rey de baloncesto",
+    "date": "2026-12-10",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/venta-de-abonos-para-la-copa-del-rey-de-baloncesto-10-12-2026"
+  },
+  {
+    "id": "ya-esta-a-la-venta-el-nuevo-pack-de-baloncesto-2026-2027-10-12-2026",
+    "title": "Ya está a la venta el nuevo pack de baloncesto 2026/2027",
+    "tag": "Actualidad",
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-EUROLIGA-J04-RM-PARTIZAN-PRESENTACION-GRUPO_SG19504?$Desktop$&fit=wrap&wid=800",
+    "description": "Ya está a la venta el nuevo pack de baloncesto 2026/2027",
+    "date": "2026-12-10",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/ya-esta-a-la-venta-el-nuevo-pack-de-baloncesto-2026-2027-10-12-2026"
+  },
+  {
+    "id": "bmw-espana-entrega-los-vehiculos-oficiales-al-primer-equipo-de-baloncesto-09-12-2026",
+    "title": "BMW España entrega los vehículos oficiales al primer equipo de baloncesto",
+    "tag": "Actualidad",
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-01-RM-BMW-BASKET5340-group?$Desktop$&fit=wrap&wid=800",
+    "description": "BMW España entrega los vehículos oficiales al primer equipo de baloncesto",
+    "date": "2026-12-09",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/bmw-espana-entrega-los-vehiculos-oficiales-al-primer-equipo-de-baloncesto-09-12-2026"
+  },
+  {
+    "id": "el-triple-con-la-increible-parabola-de-llull-en-el-clasico-04-12-2026",
+    "title": "El triple con la increíble parábola de Llull en el Clásico",
+    "tag": "Actualidad",
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-EUROLIGA-J15-RM-BARCELONA-ALEGRIA-LLULL_448A0681?$Desktop$&fit=wrap&wid=800",
+    "description": "El triple con la increíble parábola de Llull en el Clásico",
+    "date": "2026-12-04",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/el-triple-con-la-increible-parabola-de-llull-en-el-clasico-04-12-2026"
+  },
+  {
+    "id": "el-palacio-recordo-a-fernando-martin-en-el-37o-aniversario-de-su-fallecimiento-03-12-2026",
+    "title": "El Palacio recordó a Fernando Martín en el 37º aniversario de su fallecimiento",
+    "tag": "Actualidad",
+    "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-EUROLIGA-J15-RM-BARCELONA-HOMENAJE-FERNANDO-MARTIN-_SG21761?$Desktop$&fit=wrap&wid=800",
+    "description": "El Palacio recordó a Fernando Martín en el 37º aniversario de su fallecimiento",
+    "date": "2026-12-03",
+    "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/actualidad/el-palacio-recordo-a-fernando-martin-en-el-37o-aniversario-de-su-fallecimiento-03-12-2026"
   }
 ];
