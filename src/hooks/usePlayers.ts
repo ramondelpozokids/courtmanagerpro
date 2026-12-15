@@ -103,7 +103,7 @@ export function usePlayers(teamId: string = DEFAULT_TEAM_ID, options: UsePlayers
         return;
       }
 
-      const res = await fetch(`/api/players?team_id=${encodeURIComponent(teamId)}`, {
+      const res = await fetch(`/api/players?team_id=${encodeURIComponent(teamId)}&active=all`, {
         credentials: 'include',
         cache: 'no-store',
       });
@@ -324,7 +324,7 @@ export function usePlayers(teamId: string = DEFAULT_TEAM_ID, options: UsePlayers
         const body = await res.json().catch(() => ({}));
         throw new Error(body.error || 'No se pudo eliminar el jugador');
       }
-      setPlayers((prev) => prev.filter((p) => p.id !== id));
+      await fetchPlayers();
     },
     [demoActive, fetchPlayers]
   );

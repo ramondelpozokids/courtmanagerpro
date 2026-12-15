@@ -14,7 +14,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
   const teamId = searchParams.get('team_id');
   const search = searchParams.get('search');
   const position = searchParams.get('position');
-  const active = searchParams.get('active') !== 'false';
+  const activeParam = searchParams.get('active');
 
   if (!teamId) return NextResponse.json({ error: 'team_id requerido' }, { status: 400 });
 
@@ -23,12 +23,10 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
 
   const db = (await getClubDataWriteClient()) as any;
 
-  let query = db
-    .from('players')
-    .select('*')
-    .eq('team_id', teamId)
-    .eq('is_active', active)
-    .order('dorsal');
+  let query = db.from('players').select('*').eq('team_id', teamId).order('dorsal');
+  if (activeParam !== 'all') {
+    query = query.eq('is_active', activeParam !== 'false');
+  }
 
   if (search) {
     const safe = search.replace(/[%_,]/g, '').slice(0, 80);

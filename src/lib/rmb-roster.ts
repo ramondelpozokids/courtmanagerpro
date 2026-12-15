@@ -125,34 +125,48 @@ function mergeLivePlayerOntoPack(packP: Player, liveP: Player): Player {
   };
 }
 
+function departedSlugSet() {
+  return new Set(RMB_DEPARTED_PLAYER_SLUGS.map(canonicalPlayerSlug));
+}
+
+function isDepartedRmbPlayer(player: Player, leftoverSlugs: Set<string>): boolean {
+  const slug = canonicalPlayerSlug(String(player.official_slug || player.metadata?.official_slug || ''));
+  if (slug && leftoverSlugs.has(slug)) return true;
+  return normKey(player.full_name || '').includes('shulga');
+}
+
 /**
- * Plantilla RMB: la base del club (tras «Actualizar plantilla oficial») manda.
- * El pack embebido rellena huecos y sirve si Supabase viene vacío.
- * Las altas de un scrape (p. ej. Smith) se ven aunque el deploy aún no las lleve.
+ * Plantilla RMB: el pack rellena huecos si Supabase viene vacío.
+ * Si Carlos da de baja a alguien, esa baja manda: el pack no lo resucita al refrescar.
  */
 export function preferRmbRosterIfStale(live: Player[], teamId: string): Player[] {
-  if (teamId !== CLUB_TEAM_IDS.rmb) return live;
-  const pack = rmbPackAsPlayers(teamId);
+  if (teamId !== CLUB_TEAM_IDS.rmb) return live.filter((p) => p.is_active !== false);
+  const leftoverSlugs = departedSlugSet();
+  const pack = rmbPackAsPlayers(teamId).filter((p) => !isDepartedRmbPlayer(p, leftoverSlugs));
+  if (!live.length) return pack;
+
   const liveActive = live.filter((p) => p.is_active !== false);
-  if (!liveActive.length) return pack;
-
   const usedLiveIds = new Set<string>();
-  const fromPack = pack.map((packP) => {
-    const liveP = pickLiveForPack(packP, liveActive);
-    if (!liveP) return packP;
-    usedLiveIds.add(liveP.id);
-    return mergeLivePlayerOntoPack(packP, liveP);
-  });
+  const fromPack: Player[] = [];
 
-  const leftoverSlugs = new Set(RMB_DEPARTED_PLAYER_SLUGS.map(canonicalPlayerSlug));
+  for (const packP of pack) {
+    const matchingLive = live.find((l) => livePlayerMatchesPack(l, packP));
+    if (matchingLive && matchingLive.is_active === false) continue;
+    const liveP = pickLiveForPack(packP, liveActive);
+    if (!liveP) {
+      fromPack.push(packP);
+      continue;
+    }
+    usedLiveIds.add(liveP.id);
+    fromPack.push(mergeLivePlayerOntoPack(packP, liveP));
+  }
 
   const altasFromSync = liveActive.filter((liveP) => {
     if (usedLiveIds.has(liveP.id)) return false;
     const slug = canonicalPlayerSlug(String(liveP.official_slug || liveP.metadata?.official_slug || ''));
     const fromOfficial = Boolean(slug) || String(liveP.source || '') === 'realmadrid.com';
     if (!fromOfficial) return false;
-    if (slug && leftoverSlugs.has(slug)) return false;
-    if (normKey(liveP.full_name || '').includes('shulga')) return false;
+    if (isDepartedRmbPlayer(liveP, leftoverSlugs)) return false;
     return !fromPack.some((packP) => livePlayerMatchesPack(liveP, packP));
   });
 
@@ -175,17 +189,21 @@ export function preferRmbStaffIfStale(
   live: Record<string, unknown>[],
   teamId: string
 ): Record<string, unknown>[] {
-  if (teamId !== CLUB_TEAM_IDS.rmb) return live;
+  if (teamId !== CLUB_TEAM_IDS.rmb) return live.filter((s) => s.is_active !== false);
   const pack = rmbPackAsStaff() as Record<string, unknown>[];
   if (!live.length) return pack;
 
   const liveActive = live.filter((s) => s.is_active !== false);
-  if (!liveActive.length) return pack;
-
-  return pack.map((packS) => {
+  const out: Record<string, unknown>[] = [];
+  for (const packS of pack) {
+    const matchingLive = live.find((l) => liveStaffMatchesPack(l, packS));
+    if (matchingLive && matchingLive.is_active === false) continue;
     const liveS = liveActive.find((l) => liveStaffMatchesPack(l, packS));
-    if (!liveS) return packS;
-    return {
+    if (!liveS) {
+      out.push(packS);
+      continue;
+    }
+    out.push({
       ...packS,
       ...liveS,
       full_name: packS.full_name,
@@ -197,6 +215,7 @@ export function preferRmbStaffIfStale(
       shirt_size: liveS.shirt_size ?? packS.shirt_size,
       shorts_size: liveS.shorts_size ?? packS.shorts_size,
       shoe_size: liveS.shoe_size ?? packS.shoe_size,
-    };
-  });
+    });
+  }
+  return out;
 }

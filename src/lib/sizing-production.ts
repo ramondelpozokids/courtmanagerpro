@@ -201,7 +201,7 @@ export async function loadProductionSizing(
   const supabase = getSupabaseClient() as any;
 
   const [{ data: playerJson, error: pErr }, staffRes, { data: customRows }] = await Promise.all([
-    fetch(`/api/players?team_id=${encodeURIComponent(teamId)}`, {
+    fetch(`/api/players?team_id=${encodeURIComponent(teamId)}&active=all`, {
       credentials: 'include',
       cache: 'no-store',
     }).then(async (res) => {
