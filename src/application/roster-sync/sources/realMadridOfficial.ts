@@ -140,7 +140,7 @@ export class RealMadridOfficialSource implements RosterSource {
       throw new Error('No se pudo parsear la plantilla oficial (estructura HTML desconocida)');
     }
 
-    const departed = new Set(RMB_DEPARTED_PLAYER_SLUGS);
+    const departed = new Set<string>(RMB_DEPARTED_PLAYER_SLUGS);
     const players = listPlayers
       .filter((p) => p?.slug)
       .filter((p) => !departed.has(String(p.slug)))
