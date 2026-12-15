@@ -101,7 +101,7 @@ export async function applyPlayerPhotoToRmb(params: {
   const player = findPlayerByFile(players, params.filename);
   if (!player) {
     throw new Error(
-      `No se encontró jugador para "${params.filename}". Usa nombre-slug (max-shulga.jpg) o dorsal (17.png).`
+      `No se encontró jugador para "${params.filename}". Usa nombre-slug (facundo-campazzo.jpg) o dorsal (7.png).`
     );
   }
 

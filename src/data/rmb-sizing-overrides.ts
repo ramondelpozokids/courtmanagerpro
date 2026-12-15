@@ -36,22 +36,6 @@ export const DEFAULT_STAFF_SIZES: RmbStaffSizeOverride = {
 
 /** Tallas importadas — nota utilería LUNES R. MEDICO Y TINO (12-08-2026) */
 export const RMB_PLAYER_SIZE_OVERRIDES: Record<string, RmbPlayerSizeOverride> = {
-  'maksym-shulga': {
-    legacyId: 'p3',
-    jersey: 'XL',
-    shorts: 'XL',
-    shoes: '45',
-    socks: 'M',
-    warmupShirt: 'XL',
-  },
-  'max-shulga': {
-    legacyId: 'p3',
-    jersey: 'XL',
-    shorts: 'XL',
-    shoes: '45',
-    socks: 'M',
-    warmupShirt: 'XL',
-  },
   'facundo-campazzo': {
     legacyId: 'p1',
     jersey: 'L',

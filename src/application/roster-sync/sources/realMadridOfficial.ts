@@ -19,6 +19,7 @@ import {
   parseSquadFromHtmlFallback,
 } from '../parser';
 import { RMB_OFFICIAL_PLAYERS, RMB_OFFICIAL_STAFF } from '@/data/rmb-official-roster';
+import { RMB_DEPARTED_PLAYER_SLUGS } from '@/lib/rmb-roster';
 import { inferNationality } from '@/lib/nationality';
 import { CLUB_TEAM_IDS } from '@/lib/club-team-ids';
 import { createAtleticoRosterSource } from './atleticoOfficial';
@@ -139,8 +140,10 @@ export class RealMadridOfficialSource implements RosterSource {
       throw new Error('No se pudo parsear la plantilla oficial (estructura HTML desconocida)');
     }
 
+    const departed = new Set(RMB_DEPARTED_PLAYER_SLUGS);
     const players = listPlayers
       .filter((p) => p?.slug)
+      .filter((p) => !departed.has(String(p.slug)))
       .map((p) => listItemToPlayer(p, this.url));
 
     const staff = listCoaches

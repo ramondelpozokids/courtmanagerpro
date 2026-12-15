@@ -671,114 +671,6 @@ export const RMB_OFFICIAL_PLAYERS: RmbOfficialPlayerProfile[] = [
     }
   },
   {
-    "legacyId": "p3",
-    "slug": "maksym-shulga",
-    "profile_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/plantilla/maksym-shulga",
-    "firstName": "Maksym",
-    "lastName": "Shulga",
-    "full_name": "Maksym Shulga",
-    "nickname": "Shulga",
-    "dorsal": 2,
-    "position": "Escolta",
-    "position_demo": "escolta",
-    "opta_position": "shooting_guard",
-    "nationality": null,
-    "birth_date": "2002-06-25",
-    "birth_place": "Kiev (Ucrania)",
-    "weight": "94 kg",
-    "height": "1,95 m.",
-    "photo_url": "https://assets.realmadrid.com/is/image/realmadrid/SHULGA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-    "debut": null,
-    "trajectory": "Utah State NCAA (2020-2023), VCU Rams NCAA (2023-2025), Maine Celtics G-League (2025-2026), Boston Celtics (2025-2026), Real Madrid (2026- )",
-    "trajectory_items": [
-      "Utah State NCAA (2020-2023)",
-      "VCU Rams NCAA (2023-2025)",
-      "Maine Celtics G-League (2025-2026)",
-      "Boston Celtics (2025-2026)",
-      "Real Madrid (2026- )"
-    ],
-    "palmares": [
-      "1 Supercopa de Europa"
-    ],
-    "matches_played": 11,
-    "points": 29,
-    "rebounds": 5,
-    "assists": 7,
-    "minutes_played": 86,
-    "valuation": 8,
-    "ppg": 2.6,
-    "rpg": 0.5,
-    "apg": 0.6,
-    "competition_stats": {
-      "liga_endesa": {
-        "stats": {
-          "season": "2026-2027",
-          "phase": "Temporada regular",
-          "matches_played": 6,
-          "points": 23,
-          "rebounds": 5,
-          "assists": 4,
-          "minutes_played": 60,
-          "valuation": 11,
-          "steals": 2,
-          "blocks": 0,
-          "ppg": 3.8,
-          "rpg": 0.8,
-          "apg": 0.7,
-          "source": "realmadrid.com",
-          "updated_at": "2026-12-12T18:32:22.559Z"
-        }
-      },
-      "euroliga": {
-        "stats": {
-          "season": "2026-2027",
-          "phase": "Temporada regular",
-          "matches_played": 4,
-          "points": 6,
-          "rebounds": 0,
-          "assists": 3,
-          "minutes_played": 21,
-          "valuation": 1,
-          "steals": 1,
-          "blocks": 0,
-          "ppg": 1.5,
-          "rpg": 0,
-          "apg": 0.8,
-          "source": "realmadrid.com",
-          "updated_at": "2026-12-12T18:32:22.559Z"
-        }
-      },
-      "supercopa_endesa": {
-        "stats": {
-          "season": "2026-2027",
-          "matches_played": 0,
-          "points": 0,
-          "rebounds": 0,
-          "assists": 0,
-          "minutes_played": 0,
-          "valuation": 0,
-          "ppg": 0,
-          "rpg": 0,
-          "apg": 0
-        }
-      },
-      "copa_del_rey": {
-        "stats": {
-          "season": "2026-2027",
-          "matches_played": 0,
-          "points": 0,
-          "rebounds": 0,
-          "assists": 0,
-          "minutes_played": 0,
-          "valuation": 0,
-          "ppg": 0,
-          "rpg": 0,
-          "apg": 0
-        }
-      }
-    }
-  },
-  {
     "legacyId": "p9",
     "slug": "timothe-luwawu-cabarrot",
     "profile_url": "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/plantilla/timothe-luwawu-cabarrot",
@@ -2302,9 +2194,6 @@ export function getOfficialPlayerByLegacyId(legacyId: string): RmbOfficialPlayer
 
 export function getOfficialPlayerBySlug(slug: string): RmbOfficialPlayerProfile | null {
   const key = slug.trim().toLowerCase();
-  if (key === 'max-shulga') {
-    return RMB_OFFICIAL_PLAYERS.find((p) => p.slug === 'maksym-shulga') ?? null;
-  }
   return RMB_OFFICIAL_PLAYERS.find((p) => p.slug === key) ?? null;
 }
 

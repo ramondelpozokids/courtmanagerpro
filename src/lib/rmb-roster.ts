@@ -16,7 +16,16 @@ function normKey(value: string) {
     .trim();
 }
 
-/** Plantilla oficial RMB (17 jugadores) como filas Player. */
+/** Plantilla oficial RMB (bajas: Almansa, Sissoko, Yurtseven, Shulga). */
+export const RMB_DEPARTED_PLAYER_SLUGS = [
+  'izan-almansa',
+  'mady-sissoko',
+  'omer-yurtseven',
+  'maksym-shulga',
+  'max-shulga',
+] as const;
+
+/** Plantilla oficial RMB como filas Player. */
 export function rmbPackAsPlayers(teamId: string = CLUB_TEAM_IDS.rmb): Player[] {
   return buildRmbDemoPlayersFromOfficial().map((p) => ({
     id: demoPlayerIdToUuid(p.id),
@@ -135,11 +144,7 @@ export function preferRmbRosterIfStale(live: Player[], teamId: string): Player[]
     return mergeLivePlayerOntoPack(packP, liveP);
   });
 
-  const leftoverSlugs = new Set(
-    ['izan-almansa', 'mady-sissoko', 'omer-yurtseven'].map(
-      canonicalPlayerSlug
-    )
-  );
+  const leftoverSlugs = new Set(RMB_DEPARTED_PLAYER_SLUGS.map(canonicalPlayerSlug));
 
   const altasFromSync = liveActive.filter((liveP) => {
     if (usedLiveIds.has(liveP.id)) return false;
@@ -147,6 +152,7 @@ export function preferRmbRosterIfStale(live: Player[], teamId: string): Player[]
     const fromOfficial = Boolean(slug) || String(liveP.source || '') === 'realmadrid.com';
     if (!fromOfficial) return false;
     if (slug && leftoverSlugs.has(slug)) return false;
+    if (normKey(liveP.full_name || '').includes('shulga')) return false;
     return !fromPack.some((packP) => livePlayerMatchesPack(liveP, packP));
   });
 

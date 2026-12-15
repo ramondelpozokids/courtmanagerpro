@@ -393,7 +393,10 @@ const listState = extractNgState(listHtml);
 const squad = findSquad(listState);
 if (!squad) throw new Error('squad not found on plantilla page');
 
-const listPlayers = Array.isArray(squad.players) ? squad.players : [];
+const SKIP_SLUGS = new Set(['maksym-shulga', 'max-shulga']);
+const listPlayers = (Array.isArray(squad.players) ? squad.players : []).filter(
+  (p) => !SKIP_SLUGS.has(p.slug)
+);
 const listCoaches = Array.isArray(squad.coaches) ? squad.coaches : [];
 console.log(`Found ${listPlayers.length} players, ${listCoaches.length} coaches`);
 
@@ -559,9 +562,6 @@ export function getOfficialPlayerByLegacyId(legacyId: string): RmbOfficialPlayer
 
 export function getOfficialPlayerBySlug(slug: string): RmbOfficialPlayerProfile | null {
   const key = slug.trim().toLowerCase();
-  if (key === 'max-shulga') {
-    return RMB_OFFICIAL_PLAYERS.find((p) => p.slug === 'maksym-shulga') ?? null;
-  }
   return RMB_OFFICIAL_PLAYERS.find((p) => p.slug === key) ?? null;
 }
 
